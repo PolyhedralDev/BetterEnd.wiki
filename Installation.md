@@ -6,5 +6,6 @@
 worlds:
   world_the_end:
     generator: BetterEnd
-``` (Replace world_the_end with the name of the world you would like to assign the generator to. The default End dimension is called world_the_end)
+``` 
+    (Replace world_the_end with the name of the world you would like to assign the generator to. The default End dimension is called world_the_end)
 5. Restart your server and you're good to go!
