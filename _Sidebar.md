@@ -14,3 +14,4 @@
 ## [Configuration](https://github.com/dfsek/BetterEnd-Issues/wiki/Configuration)
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
 * [Example Configurations](https://github.com/dfsek/BetterEnd-Issues/wiki/Example-Configurations)
+* [Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/Common-Issues)
