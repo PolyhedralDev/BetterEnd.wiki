@@ -1,7 +1,7 @@
 ### No obsidian pillars generate on the main End Island
 ***
 
-You are running an outdated version of Paper or Spigot. If you downloaded Spigot from GetBukkit or any similar service, not only iswhat they distribute illegal, but it is also almost certainly eons out of date. If you are using Spigot (Which is not at all recommended) build it yourself using [BuildTools](http://spigotmc.org/wiki/buildtools). We recommend using [Paper](https://papermc.io/), as it is a drop-in replacement for Spigot that increases performance immensely.
+You are running an outdated version of Paper or Spigot. If you downloaded Spigot from GetBukkit or any similar service, [not only is what they distribute illegal](https://www.spigotmc.org/wiki/unofficial-explanation-about-the-dmca/), but it is also almost certainly eons out of date. If you are using Spigot (Which is not at all recommended) build it yourself using [BuildTools](http://spigotmc.org/wiki/buildtools). We recommend using [Paper](https://papermc.io/), as it is a drop-in replacement for Spigot that increases performance immensely.
 ### Structures generate with incorrectly rotated stairs, end rods, etc.
 ***
 
