@@ -1,8 +1,8 @@
-<details>
+* <details>
   <summary>update-checker</summary>
 
 <details>
-    <summary>enable</summary>
+  * <summary>enable</summary>
 
     Whether or not to enable the update checker
 
@@ -10,7 +10,7 @@
 
   </details>
 
-<details>
+  * <details>
     <summary>frequency</summary>
 
     The frequency (in seconds) to check for updates
