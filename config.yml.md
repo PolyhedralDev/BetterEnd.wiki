@@ -1,6 +1,7 @@
 <ul>
     <li>
        <details>
+
           <summary>update-checker</summary>
 
           <ul>
@@ -14,8 +15,10 @@
                    Default value: `true`
 
                 </details>
+
              </li>
              <li>
+
                 <details>
 
                    <summary>frequency</summary>
@@ -26,7 +29,9 @@
                 </details>
 
              </li>
+
           </ul>
-          
+
        </details>
+       
     </li></ul>
