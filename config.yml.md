@@ -1,8 +1,8 @@
 * <details>
   <summary>update-checker</summary>
 
-<details>
-  * <summary>enable</summary>
+  * <details>
+  <summary>enable</summary>
 
     Whether or not to enable the update checker
 
