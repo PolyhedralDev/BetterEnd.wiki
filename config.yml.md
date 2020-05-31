@@ -53,7 +53,7 @@
                                      Default value: 8
                                   </details>
                             </ul>
-                      </li>
+                      </li></ul>
                       </details>
                    
              </li>
