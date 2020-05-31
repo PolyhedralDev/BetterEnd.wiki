@@ -50,7 +50,7 @@
                             </ul>
                       </li>
                       </details>
-                   </ul>
+                   
              </li>
              </details></li>
              <li>
