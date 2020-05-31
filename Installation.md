@@ -8,4 +8,4 @@ worlds:
     generator: BetterEnd
 ``` 
 5. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
-6. Restart (re_start_, not re_load_) your server and you're good to go!
+6. Restart (re*start*, not re*load*) your server and you're good to go!
