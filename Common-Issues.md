@@ -12,4 +12,4 @@ You are running an outdated version of WorldEdit. Download the latest from their
 
 ### My server lags when exploring
 
-You probably haven't [pregenerated](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).
+You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).
