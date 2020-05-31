@@ -23,7 +23,7 @@
 <details>
   <summary>outer-islands</summary>
  
-<details>
+* <details>
   <summary>structures</summary>
 
 Settings for structure generation
@@ -47,7 +47,7 @@ Default value: 8
 </details>
 </details>
 </details>
-<details>
+* <details>
  <summary>ruins</summary>
 
 Settings for ruin generation
@@ -60,42 +60,42 @@ The percent chance that a ruin will attempt to generate in each chunk.
 Default value: `15`
 </details>
 </details>
-<details>
+* <details>
   <summary>noise</summary>
 
 The noise scale of island generation. Larger values correspond to larger islands, and smaller values to smaller islands.
 
 Default value: `56`
 </details>
-<details>
+* <details>
   <summary>island-height</summary>
 
 The base height of the top of islands
 
 Default value: `64`
 </details>
-<details>
+* <details>
   <summary>island-threshold</summary>
 
 The percentage of the End that is land. Higher values mean that more land will generate, with less void. A value over 100 will mean no void will generate. A value of zero will generate all void.
 
 Default value: `30`
 </details>
-<details>
+* <details>
   <summary>cave-decoration</summary>
 
 Whether or not cave decorations are enabled in the End biomes (End and Shattered End, this settig does not affect the Aether)
 
 Default value: `true`
 </details>
-<details>
+* <details>
   <summary>biome-size</summary>
 
 The general size of biomes. Larger values correspond to larger biomes.
 
 Default value: `1024`
 </details>
-<details>
+* <details>
   <summary>generate-end-cities</summary>
 
 Whether or not to generate Vanilla End Cities
