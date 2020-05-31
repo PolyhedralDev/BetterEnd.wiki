@@ -8,3 +8,7 @@ If you downloaded Spigot from GetBukkit or any similar service, [not only is wha
 ***
 
 You are running an outdated version of WorldEdit. Download the latest from their [Bukkit Page](https://dev.bukkit.org/projects/worldedit/files).
+
+### My server lags when exploring
+***
+You probably haven't [pregenerated](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).
