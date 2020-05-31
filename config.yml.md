@@ -1,5 +1,8 @@
 ## Default `config.yml`
-```yaml
+<details>
+  <summary>Images</summary>
+  
+  ```yaml
 update-checker:
   enable: true
   frequency: 3600
@@ -37,3 +40,6 @@ prevent-enderman-block-pickup: true
 debug: false
 
 ```
+
+</details>
+
