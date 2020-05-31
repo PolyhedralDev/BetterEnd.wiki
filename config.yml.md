@@ -20,25 +20,25 @@
   </details>
 
 </details>
-<details>
+* <details>
   <summary>outer-islands</summary>
  
 * <details>
   <summary>structures</summary>
 
 Settings for structure generation
-<details>
+* <details>
   <summary>chance-per-chunk</summary>
 
 The chance that the plugin will attempt to place a structure in each chunk
 
 Default value: 4
 </details>
-<details>
+* <details>
   <summary>shulker-nest</summary>
 
 Settings for Shulker Nests
-<details>
+* <details>
   <summary>shulker-spawn-attempts</summary>
 
 The number of times the plugin will attempt to spawn Shulkers after a Shulker Nest is generated
