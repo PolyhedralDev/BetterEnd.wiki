@@ -1,6 +1,7 @@
 ## [Home](https://github.com/dfsek/BetterEnd-Issues/wiki)
 ## [Installation](https://github.com/dfsek/BetterEnd-Public/wiki/Installation)
 * [Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/Common-Issues)
+* [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
 ## Biomes
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
