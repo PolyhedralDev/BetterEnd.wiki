@@ -2,6 +2,7 @@
     <li>
        <details>
           <summary>update-checker</summary>
+
           <ul>
              <li>
                 <details>
@@ -26,5 +27,6 @@
 
              </li>
           </ul>
+          
        </details>
     </li></ul>
