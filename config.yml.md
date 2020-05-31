@@ -1,24 +1,23 @@
-><details>
->  <summary>update-checker</summary>
+<details>
+  <summary>update-checker</summary>
 
->><details>
->>  <summary>enable</summary>
->>
->>    Whether or not to enable the update checker
->>
->>    Default value: `true`
->>
->>  </details>
->><details>
->>   <summary>frequency</summary>
->>
->>   The frequency (in seconds) to check for updates
->>
->>    Default value: `3600` (1 hour)
->>
->>  </details>
->
-></details>
+<details>
+  <summary>enable</summary>
+
+    Whether or not to enable the update checker
+
+    Default value: `true`
+
+  </details>
+<details>
+   <summary>frequency</summary>
+
+   The frequency (in seconds) to check for updates
+
+    Default value: `3600` (1 hour)
+
+  </details>
+</details>
 <details>
   <summary>outer-islands</summary>
  
