@@ -20,7 +20,7 @@
   </details>
 
 </details>
-* <details>
+<details>
   <summary>outer-islands</summary>
  
 * <details>
