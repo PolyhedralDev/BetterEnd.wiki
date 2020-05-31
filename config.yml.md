@@ -51,11 +51,12 @@
                                      The number of times the plugin will attempt to spawn Shulkers after a Shulker Nest is generated
 
                                      Default value: 8
-                                  </details>
+                                  </details></li>
                             </ul>
                        </li>
                     </ul>
-                </details></li></ul>
+                </details></li>
+            </ul>
              </details></li>
              <li>
                 <details>
@@ -121,9 +122,7 @@
                    Default value: `false` (It is recommended not to change this, as End Cities have been made obsolete by plugin content)
                 </details>
              </li>
-          </ul>
        </details>
-    </li></ul>
     <li>
        <details>
           <summary>aether</summary>
