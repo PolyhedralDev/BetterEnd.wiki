@@ -7,3 +7,13 @@ The Aether is home to the following **biome-specific** structures:
 * [Abandoned Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
 * [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
 * [Gold Dungeons](https://github.com/dfsek/BetterEnd-Issues/wiki/Gold-Dungeon)
+
+<details>
+  <summary>Images</summary>
+  
+  ![Aether](https://i.imgur.com/S7ndfPu.png)
+  ![Aether](https://i.imgur.com/nbU17Q0.png)
+  ![Aether](https://i.imgur.com/mUyi1o3.png)
+  ![Aether](https://i.imgur.com/4WyN2pP.png)
+
+</details>
