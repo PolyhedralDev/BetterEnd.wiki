@@ -53,10 +53,9 @@
                                      Default value: 8
                                   </details>
                             </ul>
-                      </li></ul>
-                      </details>
-                   
-             </li>
+                       </li>
+                    </ul>
+                </details></li></ul>
              </details></li>
              <li>
                 <details>
