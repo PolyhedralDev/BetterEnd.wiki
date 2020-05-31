@@ -10,4 +10,4 @@ worlds:
 5. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
 6. Restart (re*start*, not re*load*) your server and you're good to go!
 
-## **NOTE: If you care about performance, it is *highly* recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)**
+# **NOTE: If you care about performance, it is *highly* recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)**
