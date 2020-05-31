@@ -1,6 +1,6 @@
 ## Default `config.yml`
 <details>
-  <summary>Images</summary>
+  <summary>config.yml</summary>
   
   ```yaml
 update-checker:
@@ -43,3 +43,47 @@ debug: false
 
 </details>
 
+## Documentation
+<details>
+  <summary>update-checker</summary>
+  
+
+</details>
+<details>
+  <summary>outer-islands</summary>
+  
+
+</details>
+<details>
+  <summary>aether</summary>
+  
+
+</details>
+<details>
+  <summary>trees</summary>
+  
+
+</details>
+<details>
+  <summary>enable-beta-boss</summary>
+  Whether or not to enable the beta Gold Dungeon boss
+
+  Not recommended, as in its current state, it is just a Zombie.
+
+  Default value: `false`
+
+</details>
+<details>
+  <summary>prevent-enderman-block-pickup</summary>
+  
+  When this is enabled, Endermen will not be able to pick up blocks. This is useful for preventing Endermen from picking apart the Aether.
+
+  Default value: `true`
+</details>
+<details>
+  <summary>debug</summary>
+  
+  Enable/disable debug logging in the plugin. Only enable this if you are having issues and a dev tells you to turn it on.
+
+  Default value: `false`
+</details>
