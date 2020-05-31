@@ -1,3 +1,4 @@
+## Default `config.yml`
 ```yaml
 update-checker:
   enable: true
