@@ -27,7 +27,7 @@
              </li>
           </ul>
        </details>
-    </li>
+    </li></ul>
     <li>
        <details>
 
@@ -193,7 +193,7 @@
     </li>
     <li>
        <details>
-           
+
           <summary>debug</summary>
 
           Enable/disable debug logging in the plugin. Only enable this if you are having issues and a dev tells you to turn it on.
