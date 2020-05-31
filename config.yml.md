@@ -44,7 +44,7 @@ debug: false
 </details>
 
 ## Documentation
-<details>
+* <details>
   <summary>update-checker</summary>
 
 * <details>
@@ -63,25 +63,25 @@ debug: false
     Default value: `3600` (1 hour)
   </details>
 </details>
-<details>
+* <details>
   <summary>outer-islands</summary>
   
 * <details>
   <summary>structures</summary>
 
 Settings for structure generation
-<details>
+* <details>
   <summary>chance-per-chunk</summary>
 
 The chance that the plugin will attempt to place a structure in each chunk
 
 Default value: 4
 </details>
-<details>
+* <details>
   <summary>shulker-nest</summary>
 
 Settings for Shulker Nests
-<details>
+* <details>
   <summary>shulker-spawn-attempts</summary>
 
 The number of times the plugin will attempt to spawn Shulkers after a Shulker Nest is generated
@@ -95,7 +95,7 @@ Default value: 8
 
 Settings for ruin generation
 
-<details>
+* <details>
   <summary>chance-per-chunk</summary>
 
 The percent chance that a ruin will attempt to generate in each chunk.
@@ -146,17 +146,17 @@ Whether or not to generate Vanilla End Cities
 Default value: `false` (It is recommended not to change this, as End Cities have been made obsolete by plugin content)
 </details>
 </details>
-<details>
+* <details>
   <summary>aether</summary>
   
 
 </details>
-<details>
+* <details>
   <summary>trees</summary>
   
 
 </details>
-<details>
+* <details>
   <summary>enable-beta-boss</summary>
   Whether or not to enable the beta Gold Dungeon boss
 
@@ -165,14 +165,14 @@ Default value: `false` (It is recommended not to change this, as End Cities have
   Default value: `false`
 
 </details>
-<details>
+* <details>
   <summary>prevent-enderman-block-pickup</summary>
   
   When this is enabled, Endermen will not be able to pick up blocks. This is useful for preventing Endermen from picking apart the Aether.
 
   Default value: `true`
 </details>
-<details>
+* <details>
   <summary>debug</summary>
   
   Enable/disable debug logging in the plugin. Only enable this if you are having issues and a dev tells you to turn it on.
