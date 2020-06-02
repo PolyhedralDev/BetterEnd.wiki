@@ -24,7 +24,9 @@ SkeletonKingItemDrops:
   - KingsCrown 1 0.01
   - SkeletonKingSword 0.1
   - GOLD_NUGGET 32-64 1
-  - DIAMOND 1-12 0.8```
+  - DIAMOND 1-12 0.8
+```
+***
 
 Now you have an exciting boss fight for your players to complete before being rewarded with an Elytra!
 If you would like to customize your boss, see the [MythicMobs documentation](https://www.mythicmobs.net/manual/doku.php) for designing your own. When you are done, simply change `aether.mythic-boss.gold-name` in BetterEnd's `config.yml` to the name of your boss.
