@@ -5,6 +5,7 @@
 * [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
 ## Biomes
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
+* [Aether Highlands](https://github.com/dfsek/BetterEnd-Public/wiki/Aether-Highlands)
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
 * [Shattered End](https://github.com/dfsek/BetterEnd-Issues/wiki/Shattered-End)
 * [Void](https://github.com/dfsek/BetterEnd-Issues/wiki/Void)
