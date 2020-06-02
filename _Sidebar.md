@@ -2,6 +2,7 @@
 ## [Installation](https://github.com/dfsek/BetterEnd-Public/wiki/Installation)
 * [Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/Common-Issues)
 * [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
+* [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
 ## Biomes
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
