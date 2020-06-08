@@ -1,1 +1,2 @@
-To get premium, become a Patron, or make a one-time donation of $5 or more on PayPal.
+TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make a one-time donation on PayPal](http://paypal.me/dfsek).
+
