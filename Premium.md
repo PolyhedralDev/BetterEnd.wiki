@@ -1,0 +1,1 @@
+To get premium, become a Patron, or make a one-time donation of $5 or more on PayPal.
