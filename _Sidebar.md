@@ -1,5 +1,6 @@
 ## [Home](https://github.com/dfsek/BetterEnd-Issues/wiki)
 ## [Installation](https://github.com/dfsek/BetterEnd-Public/wiki/Installation)
+* [Premium](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)
 * [Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/Common-Issues)
 * [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
 * [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
