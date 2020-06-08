@@ -10,6 +10,7 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 
 ### Patreon
 * [Becoming a Patron](https://www.patreon.com/dfsek) that donates $5 or more per month will give you access to **all** premium builds, so long as you remain a Patron.
+* Using Patreon is recommended, as it allows you to instantly gain access to the plugin rather than having to wait, and provides additional benefits.
 
 ### PayPal
 * [Making a PayPal donation](http://paypal.me/dfsek) of $5 or more grants you access to **the most current** premium build. To update, you will have to donate again.
