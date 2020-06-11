@@ -19,4 +19,5 @@
 * [Shulker Nest](https://github.com/dfsek/BetterEnd-Issues/wiki/Shulker-Nest)
 ## Configuration
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
+* [Custom Loot Tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables)
 * [Example Configurations](https://github.com/dfsek/BetterEnd-Issues/wiki/Example-Configurations)
