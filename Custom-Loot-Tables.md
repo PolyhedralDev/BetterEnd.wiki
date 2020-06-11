@@ -1,0 +1,17 @@
+# NOTE: THIS IS A [PREMIUM](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)-ONLY FEATURE!
+
+## As of Premium version 3.0.0, the loot table of any structure can be changed.
+
+* To create a loot table, use [this generator](https://amaury.carrade.eu/minecraft/loot_tables). A tutorial on how to set up the loot table is available on their website.
+**Do not prefix item names with `minecraft:`! (ex. `stone` is a valid item name, `minecraft:stone` is not.**
+* Download your loot table, and create a folder in `plugins/BetterEnd` called `loot`.
+* Name your loot table `<ID of structure>.json`, and place it inside the folder. (A list of structures and their IDs can be found below)
+
+| Structure Name  | Structure ID                                                                                    |
+|-----------------|-------------------------------------------------------------------------------------------------|
+| Abandoned House | `wood_house`, `cobble_house`                                                                    |
+| End House       | `end_house`                                                                                     |
+| End Stronghold  | `stronghold`                                                                                    |
+| Shulker Nest    | `shulker_nest`                                                                                  |
+| Gold Dungeon    | `gold_dungeon` (When MythicBoss is disabled) `gold\_dungeon\_boss` (When MythicBoss is enabled) |
+| End Ship        | `end_ship`                                                                                      |
