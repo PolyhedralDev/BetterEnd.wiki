@@ -14,5 +14,5 @@
 | End House       | `end_house`                                                                                   |
 | End Stronghold  | `stronghold`                                                                                  |
 | Shulker Nest    | `shulker_nest`                                                                                |
-| Gold Dungeon    | `gold_dungeon` (When MythicBoss is disabled) `gold_dungeon_boss` (When MythicBoss is enabled) |
+| Gold Dungeon    | `gold_dungeon` (When MythicBoss is disabled)<br>`gold_dungeon_boss` (When MythicBoss is enabled) |
 | End Ship        | `end_ship`                                                                                    |
