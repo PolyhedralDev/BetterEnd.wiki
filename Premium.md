@@ -2,9 +2,9 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 
 # Details
 ## Why Premium?
-* Premium removes the message players receive when joining the server.
-* Premium gives you access to additional features, such as the ability to implement custom loot tables, and custom structures (custom structures are currently unimplemented)
-* It supports the plugin!
+* Premium enables 2 amazing exclsive biomes (both with procedurally generated custom trees)
+* Premium gives you the ability to implement custom loot tables in structures
+* It supports the plugin's development!
 
 ## How do I get Premium?
 
