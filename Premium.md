@@ -20,4 +20,5 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 ## Premium Rules
 * You may use the premium version of this resource on as many of **your** servers as you would like, without having to pay for each.
 * Do not redistribute the premium version in any way. Do not give it to other people, upload it to the Internet, etc.
+
 **If you are found to be in violation of these rules, you access to the premium resource may be revoked, and if applicable, a DMCA takedown may be filed.**
