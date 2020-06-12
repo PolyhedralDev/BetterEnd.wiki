@@ -2,7 +2,7 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 
 # Details
 ## Why Premium?
-* Premium enables 2 amazing exclsive biomes (both with procedurally generated custom trees)
+* Premium enables 2 amazing exclusive biomes (both with procedurally generated custom trees)
 * Premium gives you the ability to implement custom loot tables in structures
 * It supports the plugin's development!
 
