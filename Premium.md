@@ -16,3 +16,8 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 * [Making a PayPal donation](http://paypal.me/dfsek) of $10 or more will grant you access to **all** premium builds, current and future.
 * If you have donated, send a receipt of the PayPal transaction to dfsek on Discord.
 * You will receive a Discord role granting you access to a channel containing premium builds.
+
+## Premium Rules
+* You may use the premium version of this resource on as many of **your** servers as you would like, without having to pay for each.
+* Do not redistribute the premium version in any way. Do not give it to other people, upload it to the Internet, etc.
+**If you are found to be in violation of these rules, you access to the premium resource may be revoked, and if applicable, a DMCA takedown may be filed.**
