@@ -10,7 +10,8 @@
 ```yaml
 #The maximum number of Mythic Mobs in the world before the plugin stops attempting to spawn more.
 mythicmob-cap: 10
-#Whether the cap is calculated per-player. Ex: If the cap is 10 and there are 5 players online, the effective cap will be 50.
+#Whether the cap is calculated per-player. Ex: If the cap is 10 and there
+#are 5 players online, the effective cap will be 50.
 cap-is-per-player: true
 #The number of seconds between spawn attempts.
 spawn-frequency: 5
@@ -37,3 +38,20 @@ mobs:
 ```
 
 </details>
+* The main configuration values are outlined in the default config. The actual mob config values are outlined below: ```yaml
+#The biome in which to spawn the mob.
+biome: AETHER
+#The weight at which the mob is chosen. The probability that a mob will be chosen is (Weight) / (Total Weights).
+weight: 50
+#The minimum radial distance from the player that the mob will spawn.
+minDistance: 10
+#The maximum radial distance from the player that the mob will spawn.
+maxDistance: 30
+#The minimum size of the "group" or "herd" of mobs. Must be at least one.
+minGroupSize: 1
+#The maximum size of the "group" or "herd" of mobs.
+maxGroupSize: 4
+#The maximum light level at which the mob can spawn.
+maxLight: 9
+#Whether to spawn the mob on the GROUND or in the AIR.
+spawn: GROUND
