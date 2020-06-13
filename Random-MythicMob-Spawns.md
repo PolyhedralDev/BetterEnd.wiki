@@ -18,7 +18,10 @@ spawn-frequency: 5
 #The configuration of mobs
 mobs:
   - name: SkeletalKnight
-    biome: AETHER
+    biomes: 
+      - AETHER
+      - AETHER_HIGHLANDS
+      - AETHER_FOREST
     weight: 50
     minDistance: 10
     maxDistance: 30
@@ -27,7 +30,9 @@ mobs:
     maxLight: 9
     spawn: GROUND
   - name: SkeletalMinion
-    biome: AETHER
+    biomes: 
+      - AETHER
+      - END
     weight: 50
     minDistance: 10
     maxDistance: 30
@@ -35,6 +40,16 @@ mobs:
     maxGroupSize: 4
     maxLight: 9
     spawn: GROUND
+  - name: PhantomSpawn
+    biomes: 
+      - AETHER
+    weight: 50
+    minDistance: 10
+    maxDistance: 30
+    minGroupSize: 1
+    maxGroupSize: 4
+    maxLight: 9
+    spawn: AIR
 ```
 
 </details>
@@ -48,8 +63,17 @@ mobs:
 ```yaml
 #The name of the Mythic Mob to spawn.
 name: SkeletalKnight
-#The biome in which to spawn the mob.
-biome: AETHER
+#The biomes in which to spawn the mob. All available biome IDs are listed below.
+biome:
+  - AETHER
+  - AETHER_FOREST
+  - AETHER_HIGHLANDS
+  - AETHER_HIGHLANDS_FOREST
+  - END
+  - SHATTEREED_END
+  - SHATTERED_FOREST
+  - STARFIELD
+  - VOID
 #The weight at which the mob is chosen. 
 #The probability that a mob will be chosen is (Weight) / (Total Weights).
 weight: 50
