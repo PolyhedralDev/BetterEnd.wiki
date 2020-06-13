@@ -1,6 +1,6 @@
 # NOTE: THIS IS A [PREMIUM](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)-ONLY FEATURE!
 
-## As of Premium version 3.2.1, MythicMobs can be configured to randomly spawn throughout the End.
+## As of Premium version 3.2.1, Mythic Mobs can be configured to randomly spawn throughout the End.
 * To set up this feature, create a file called `mythicSpawns.yml` in the `/plugins/BetterEnd/` directory.
 * Paste the following example config in the file: 
 <details> 
@@ -65,4 +65,4 @@ spawn: GROUND
 
 * To add more mobs, simply add more items to the `mobs` list.
 
-**NOTE: The Mob Cap is *not absolute!* It is calculated at the beginning of each spawn routine, and the routine is aborted if the number of mobs is above the cap. However, during the routine, the cap is not re-checked. This is to prevent mobs from never spawning around some players on large servers. This also means that on large servers, the mob cap could be exceeded drastically. You can check how many Mythic Mobs are currently active by running `/mm m listactive`. If you notice the amount of mobs getting too high, you may want to lower the cap, decrease the group size, or increase the time between spawns. Alternatively, you could include a skill in all your Mythic Mobs that despawns them automatically after they are a certain distance from a player.**
+**NOTE: The Mob Cap is *not absolute!* It is calculated at the beginning of each spawn routine, and the routine is aborted if the number of mobs is above the cap. However, during the routine, the cap is not re-checked. This is to prevent mobs from never spawning around some players on large servers. However, this also means that on large servers, the mob cap could be exceeded drastically. You can check how many Mythic Mobs are currently active by running `/mm m listactive`. If you notice the amount of mobs getting too high, you may want to lower the cap, decrease the group size, or increase the time between spawns. Alternatively, you could include a skill in all your Mythic Mobs that despawns them automatically after they are a certain distance from a player.**
