@@ -3,7 +3,6 @@
 * [Premium](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)
 * [Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/Common-Issues)
 * [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
-* [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
 ## Biomes
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
 * [Aether Highlands](https://github.com/dfsek/BetterEnd-Public/wiki/Aether-Highlands)
@@ -20,4 +19,5 @@
 ## Configuration
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
 * [Custom Loot Tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables)
+* [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
 * [Example Configurations](https://github.com/dfsek/BetterEnd-Issues/wiki/Example-Configurations)
