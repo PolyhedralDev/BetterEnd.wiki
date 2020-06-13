@@ -44,7 +44,8 @@ mobs:
 ```yaml
 #The biome in which to spawn the mob.
 biome: AETHER
-#The weight at which the mob is chosen. The probability that a mob will be chosen is (Weight) / (Total Weights).
+#The weight at which the mob is chosen. 
+#The probability that a mob will be chosen is (Weight) / (Total Weights).
 weight: 50
 #The minimum radial distance from the player that the mob will spawn.
 minDistance: 10
