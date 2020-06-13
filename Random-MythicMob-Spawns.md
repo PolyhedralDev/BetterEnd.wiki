@@ -27,4 +27,5 @@ mobs:
     maxGroupSize: 4
     maxLight: 9
     spawn: GROUND
-```</details>
+```
+</details>
