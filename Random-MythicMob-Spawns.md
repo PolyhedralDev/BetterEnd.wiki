@@ -5,7 +5,7 @@
 * Paste the following example config in the file: 
 <details> 
 
-<summary>Example Config</summary>
+<summary>Example `mythicSpawns.yml`</summary>
 
 ```yaml
 #The maximum number of Mythic Mobs in the world before the plugin stops attempting to spawn more.
