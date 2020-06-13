@@ -54,4 +54,4 @@ maxGroupSize: 4
 #The maximum light level at which the mob can spawn.
 maxLight: 9
 #Whether to spawn the mob on the GROUND or in the AIR.
-spawn: GROUND
+spawn: GROUND```
