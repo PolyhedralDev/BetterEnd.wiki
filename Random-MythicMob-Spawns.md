@@ -2,8 +2,7 @@
 
 ## As of Premium version 3.2.1, MythicMobs can be configured to randomly spawn throughout the End.
 * To set up this feature, create a file called `mythicSpawns.yml` in the `/plugins/BetterEnd/` directory.
-* Paste the following in the file: 
-<details> 
+* Paste the following in the file: <details> 
 
 <summary>Example Config</summary>
 
