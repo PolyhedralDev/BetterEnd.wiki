@@ -8,10 +8,13 @@
 <summary>Example Config</summary>
 
 ```yaml
-mythicmob-cap: 25
+#The maximum number of Mythic Mobs in the world before the plugin stops attempting to spawn more.
+mythicmob-cap: 10
+#Whether the cap is calculated per-player. Ex: If the cap is 10 and there are 5 players online, the effective cap will be 50.
 cap-is-per-player: true
-max-spawn-attempts: 50
+#The number of seconds between spawn attempts.
 spawn-frequency: 5
+#The configuration of mobs
 mobs:
   - name: SkeletalKnight
     biome: AETHER
