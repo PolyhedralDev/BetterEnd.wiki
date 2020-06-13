@@ -2,8 +2,7 @@
 
 ## As of Premium version 3.2.1, MythicMobs can be configured to randomly spawn throughout the End.
 * To set up this feature, create a file called `mythicSpawns.yml` in the `/plugins/BetterEnd/` directory.
-* Paste the following in the file:
-Example Configuration:
+* Paste the following in the file: <details> <summary>Example Config</summary>
 ```yaml
 mythicmob-cap: 25
 cap-is-per-player: true
@@ -28,4 +27,4 @@ mobs:
     maxGroupSize: 4
     maxLight: 9
     spawn: GROUND
-```
+```</details>
