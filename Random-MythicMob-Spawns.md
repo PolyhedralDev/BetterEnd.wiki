@@ -41,6 +41,10 @@ mobs:
 
 * The main configuration values are outlined in the default config. The actual mob config values are outlined below:
 
+<details>
+
+<summary>Mob Options</summary>
+
 ```yaml
 #The name of the Mythic Mob to spawn.
 name: SkeletalKnight
@@ -62,6 +66,8 @@ maxLight: 9
 #Whether to spawn the mob on the GROUND or in the AIR.
 spawn: GROUND
 ```
+
+</details>
 
 * To add more mobs, simply add more items to the `mobs` list.
 
