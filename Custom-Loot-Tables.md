@@ -16,3 +16,4 @@
 | Shulker Nest    | `shulker_nest`                                                                                |
 | Gold Dungeon    | `gold_dungeon` (When [MythicBoss](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) is disabled)<br>`gold_dungeon_boss` (When [MythicBoss](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) is enabled) |
 | End Ship        | `end_ship`                                                                                    |
+| End Tower       | `end_tower`                                                                                   |
