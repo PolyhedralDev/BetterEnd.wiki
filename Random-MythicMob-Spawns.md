@@ -2,7 +2,7 @@
 
 ## As of Premium version 3.2.1, MythicMobs can be configured to randomly spawn throughout the End.
 * To set up this feature, create a file called `mythicSpawns.yml` in the `/plugins/BetterEnd/` directory.
-* Paste the following in the file: 
+* Paste the following example config in the file: 
 <details> 
 
 <summary>Example Config</summary>
@@ -60,3 +60,5 @@ maxLight: 9
 #Whether to spawn the mob on the GROUND or in the AIR.
 spawn: GROUND
 ```
+
+* To add more mobs, simply add more items to the `mobs` list.
