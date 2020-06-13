@@ -38,7 +38,8 @@ mobs:
 ```
 
 </details>
-* The main configuration values are outlined in the default config. The actual mob config values are outlined below: ```yaml
+* The main configuration values are outlined in the default config. The actual mob config values are outlined below:
+```yaml
 #The biome in which to spawn the mob.
 biome: AETHER
 #The weight at which the mob is chosen. The probability that a mob will be chosen is (Weight) / (Total Weights).
