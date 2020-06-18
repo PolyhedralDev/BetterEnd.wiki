@@ -4,6 +4,7 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 ## Why Premium?
 * Premium enables 2 amazing exclusive biomes (both with procedurally generated custom trees)
 * Premium lets you have [MythicMobs spawn throughout the End](https://github.com/dfsek/BetterEnd-Public/wiki/Random-MythicMob-Spawns), with many configurable criteria!
+* Advancements! Premium adds 13 custom End-themed advancements!
 * Premium gives you the ability to implement [custom loot tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables) in structures
 * It supports the plugin's development!
 
