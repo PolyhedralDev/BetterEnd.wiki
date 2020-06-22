@@ -49,3 +49,5 @@ structures:
 </details>
 
 * If your structure has chests, and you want to implement a loot table, follow the instructions [here](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables), using your structure ID for the loot table name.
+
+### **Configure custom structures on a test server before moving to production! Incorrect configuration may cause strange generation, console error spam, and other nasty things!**
