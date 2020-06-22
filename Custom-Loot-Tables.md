@@ -4,7 +4,7 @@
 
 * To create a loot table, use [this generator](https://amaury.carrade.eu/minecraft/loot_tables). A tutorial on how to set up the loot table is available on their website.
 **Please note, the following functions are respected: Set Count, Set Damage, and Enchant With Levels. Conditions are not respected, as the tables are for chests, not mobs.**
-**Do not prefix item names with `minecraft:`! (ex. `stone` is a valid item name, `minecraft:stone` is not.**
+**Do not prefix item names with `minecraft:`! (ex. `stone` is a valid item name, `minecraft:stone` is not.<br>If using the Set Damage function, the damage should be in percentage form, not decimal! (ex. `30`, not `0.3`)**
 * Download your loot table, and create a folder in `plugins/BetterEnd` called `loot`.
 * Name your loot table `<ID of structure>.json`, and place it inside the folder. (A list of structures and their IDs can be found below)
 
