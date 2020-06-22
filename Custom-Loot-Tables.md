@@ -10,7 +10,7 @@
 
 | Structure Name  | Structure ID                                                                                  |
 |-----------------|-----------------------------------------------------------------------------------------------|
-| Abandoned House | `wood_house`, `cobble_house`                                                                  |
+| Abandoned House | `wood_house`, `spruce_house`, `cobble_house`                                                                  |
 | End House       | `end_house`                                                                                   |
 | End Stronghold  | `stronghold`                                                                                  |
 | Shulker Nest    | `shulker_nest`                                                                                |
