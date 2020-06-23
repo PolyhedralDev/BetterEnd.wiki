@@ -19,3 +19,16 @@
 | End Tower       | `end_tower`                                                                                   |
 
 * If you would like to modify a default loot table, they can be downloaded [here](https://github.com/dfsek/BetterEnd-Public/tree/master/loot).
+* If you used the Enchant With Levels function, you can disable certain enchants using the `disabled_enchants` key. Example:
+```yaml
+"functions": [
+  {
+  "function": "enchant_with_levels",
+    "levels": {
+      "min": 20,
+      "max": 39
+    },
+    "disabled_enchants": ["VANISHING_CURSE", "BINDING_CURSE", "MENDING"]
+  }
+]
+```
