@@ -1,9 +1,6 @@
 ```yaml
 #BetterEnd Generator Configuration
 
-#Do not change this value. It tells the plugin whether or not to update the config.
-config-version: 3.3.0
-
 #Update Checker settings
 update-checker:
   #Enable/Disable the Update Checker
@@ -11,25 +8,33 @@ update-checker:
   #Frequency at which updates are checked for (in seconds)
   frequency: 3600
 
+#Language in which to display plugin messages. 
+#Available languages are en_us (English), vi (Vietnamese), es (Spanish), afr_sa (Afrikaans), zh_cn (Simplified Chinese), and da (Danish)
+lang: en_us
+
 #When enabled, the entire world will be an Aether biome. 
 #Keep in mind that this prevents the Main Island from generating.
 all-aether: false
 
+#Whether or not to use Overworld biomes (Useful for making an Aether dimension)
+overworld: false
+
 #Weights of structures, used in random selections.
 #When a structure spawn candidate location is chosen, a structure is randomly selected from a list, 
 #based on its weight. The probability of any one structure being chosen is:
-#(Structure Weight) / (Total Weight)
+# (Structure Weight) / (Total Weight)
 #The default weights are out of 100, but they can add up to any number. If they add to 100, the weight
 #is equal to the percent chance of that structure being chosen.
 structure-weight:
-  #Structures that generate in the End, Shattered End, and Void biomes
+  #Structures that generate in the End, Shattered End, and Void biomes (And their variants)
   end:
-    end_tower: 24
-    stronghold: 24
-    end_house: 24
-    shulker_nest: 24
+    end_tower: 19
+    stronghold: 19
+    end_house: 19
+    shulker_nest: 19
     end_ship: 5
-  #Structures that generate in the Aether biome
+    wrecked_end_ship: 19
+  #Structures that generate in the Aether biome (And its variants)
   aether:
     gold_dungeon: 2
     cobble_house: 49
@@ -37,6 +42,8 @@ structure-weight:
 
 #Configuration options for the Outer End Islands
 outer-islands:
+  #Whether or not to teleport players who fall off islands to the Overworld (Everywhere) (Premium only)
+  fall-to-overworld: false
   #Structure options
   structures:
     #The percent chance that a structure will attempt to generate in a chunk.
@@ -77,6 +84,8 @@ outer-islands:
 
 #Configuration options for the Aether biome.
 aether:
+  #Whether or not to teleport players who fall off islands to the Overworld (Only in the Aether) (Premium only)
+  fall-to-overworld: true
   #Configuration options for Aether Clouds.
   clouds:
     #Whether or not to enable Aether Clouds.
@@ -91,6 +100,15 @@ aether:
     enable-ores: true
     #The number of tries made to generate ores in a chunk. Higher values generate more ores.
     ore-chance: 20
+    #The weights of each ore generating. Higher values mean higher chances. Set values to zero to disable specific ores.
+    weights:
+      coal_ore: 40
+      iron_ore: 25
+      gold_ore: 10
+      redstone_ore: 10
+      lapis_ore: 10
+      diamond_ore: 3
+      emerald_ore: 2
   #Whether or not to enable Aether Cave decoration.
   cave-decoration: true
   #Configuration options for Aether animals.
@@ -107,6 +125,8 @@ aether:
     enable: false
     #The name of the boss spawned in the Gold Dungeon.
     gold-name: SkeletonKing
+    #The amount of time (in days) for the chest to cool down
+    respawn-time: 14
 
 #Configuration options for trees.
 trees:
