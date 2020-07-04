@@ -8,6 +8,7 @@
 * [Aether Highlands](https://github.com/dfsek/BetterEnd-Public/wiki/Aether-Highlands)
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
 * [Shattered End](https://github.com/dfsek/BetterEnd-Issues/wiki/Shattered-End)
+* [Shattered Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Shattered-Forest)
 * [Void](https://github.com/dfsek/BetterEnd-Issues/wiki/Void)
 * [Starfield](https://github.com/dfsek/BetterEnd-Issues/wiki/Starfield)
 * [Aether Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Forest)
