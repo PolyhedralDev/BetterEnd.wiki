@@ -2,7 +2,7 @@
 An end ship that no longer flies as it has crashed amongst the endstone isles.
 
 ### Loot
-Wrecked end ship loot chests tend to contain nuggets of iron and gold with a chance of iron and diamond gear.
+Wrecked end ship loot chests tend to contain nuggets of iron and gold with a chance of diamond and their gear counterparts.
 
 ## Images
 <details>
