@@ -8,8 +8,8 @@ The Aether that consists of a forest of massive procedurally generated Oak trees
 <details>
   <summary>Images</summary>
 
-  ![aetherforest](https://imgur.com/aPqHcPz.png)
-  ![aetherforest](https://imgur.com/tDkNE9N.png)
-  ![aetherforest](https://imgur.com/hTXUC9E.png)
+  ![aetherforest](https://imgur.com/LotcC98.png)
+  ![aetherforest](https://imgur.com/DuAx5wu.png)
+  ![aetherforest](https://imgur.com/oateAys.png)
 
 </details>
