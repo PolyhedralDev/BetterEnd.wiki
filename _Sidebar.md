@@ -10,7 +10,7 @@
 * [Shattered End](https://github.com/dfsek/BetterEnd-Issues/wiki/Shattered-End)
 * [Void](https://github.com/dfsek/BetterEnd-Issues/wiki/Void)
 * [Starfield](https://github.com/dfsek/BetterEnd-Issues/wiki/Starfield)
-* [Aether Forest(https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Forest)
+* [Aether Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Forest)
 * [Aether Highlands Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands-Forest)
 ## Structures
 * [Abandoned House](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
