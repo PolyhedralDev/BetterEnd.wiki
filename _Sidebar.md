@@ -1,7 +1,7 @@
 ## [Home](https://github.com/dfsek/BetterEnd-Issues/wiki)
 ## [Installation](https://github.com/dfsek/BetterEnd-Public/wiki/Installation)
 * [Premium](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)
-* [FAQ](https://github.com/dfsek/BetterEnd-Public/wiki/FAQ)
+* [FAQ/Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/FAQ)
 * [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
 ## Biomes
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
