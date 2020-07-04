@@ -4,7 +4,7 @@ Stone brick structures and monuments that are scattered throughout the [Aether](
 <details>
   <summary>Images</summary>
   
-  ![ruin]https://imgur.com/tpIoeBy.png)
+  ![ruin](https://imgur.com/tpIoeBy.png)
   ![ruin](https://imgur.com/vNX5c2W.png)
   ![ruin](https://imgur.com/xsZsEuB.png)
 
