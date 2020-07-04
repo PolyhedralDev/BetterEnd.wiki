@@ -1,5 +1,8 @@
 A variant of the Void biome that contains hundreds of Void Stars among the void high and low. Be careful when flying an Elytra through these areas!
 
+## Generation
+Hundreds of Void Stars made of glass and a glow of glowstone are seen within this biome in which there are 4 different types of void stars.
+
 ## Images
 <details>
   <summary>Images</summary>
