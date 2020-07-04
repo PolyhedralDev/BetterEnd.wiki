@@ -19,7 +19,7 @@ End ship loot chests tend to contain iron, gold, and diamonds along with the cha
 ***
 
 ### Crashed End Ship
-An end ship that no longer flies as it has crashed amongst the end stone isles.
+An end ship that no longer flies as it has crashed amongst the endstone isles.
 
 ### Loot
 Wrecked end ship loot chests tend to contain nuggets of iron and gold with a chance of iron and diamond gear.
