@@ -1,4 +1,4 @@
-An improved version of the vanilla end ship that can be found either flying high or low in which they have crashed upon the endstone isles. 
+An improved version of the vanilla end ship that can be found either flying high amongst the sky and stars
 
 ### End Ship
 An End Ship that flies high above the end isles that contains of working tnt cannons. End ships also tend to have an Ender Dragon head put upon the bowsprit (front spike) of the end ship.
