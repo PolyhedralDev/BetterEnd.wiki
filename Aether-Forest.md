@@ -5,7 +5,7 @@
 A portion of the Aether that consists of a vast forest of giant oak trees.
 
 ## Generation
-The Aether Forest that consists of a forest of massive procedurally generated Oak trees that replace Vanilla trees. Each tree is procedurally generated making each one different and unique. 
+The Aether Forest consists of a forest of massive procedurally generated Oak trees that replace Vanilla trees. Each tree is procedurally generated making each one different and unique. 
 
 ## Structures
 The Aether Forest is home to the following **biome-specific** structures:
