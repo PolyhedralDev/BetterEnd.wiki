@@ -1,4 +1,13 @@
-A portion of the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) that is a harsh cold climate environment. Spruce trees are found here instead of regular oak along with the ground being a composition of coarse dirt, gravel, and podzol. The ground is covered in thin layers of snow along with caves and structures containing of lots of cobwebs. Hostile mobs also tend to spawn in this biome, so watch out!
+A portion of the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) that is a harsh cold climate environment full of mystery and danger...
+
+## Generation
+The Aether Highlands in a portion of the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) with a ground composition of coarse dirt, gravel, and podzol along with a thin layer of snow. Spruce trees can be found here instead of regular oak. Caves and structures contain lots of cobwebs and hostile mobs also tend to spawn in this biome, so watch out!
+
+## Structures
+The Aether Highlands is home to the following **biome-specific** structures:
+* [Abandoned Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
+* [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
+* [Gold Dungeons](https://github.com/dfsek/BetterEnd-Issues/wiki/Gold-Dungeon)
 
 ## Images
 <details>
