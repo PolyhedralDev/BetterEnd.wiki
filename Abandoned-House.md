@@ -8,10 +8,32 @@ Houses made by explorers long ago that can be found in the [Aether](https://gith
 ### Loot
 The wooden abandoned houses loot chests tend to contain lots of wood, coal, and torches. There is also a chance for iron gear such as iron armor and tools.
 
----
+## Images
+<details>
+  <summary>Images</summary>
+
+  ![wooden_house](https://imgur.com/gclQkEw.png)
+  ![wooden_house](https://imgur.com/jQfeuSY.png)
+  ![spruce_house](https://imgur.com/xapBJ2U.png)
+  ![spruce_house]()
+
+
+</details>
+
+***
 
 ### Cobblestone Abandoned Houses
 Abandoned cobblestone towers that resemble those of overworld village churches.
 
 ### Loot
 The cobblestone abandoned houses loot chests tend to contain lots of stone and cobblestone. There is also a chance for iron gear such as iron armor and tools along with possibly gold ingots.
+
+## Images
+<details>
+  <summary>Images</summary>
+
+  ![cobblestonehouse](https://imgur.com/RkFshG7.png)
+  ![cobblestonehouse](https://imgur.com/qselxFc.png)
+  ![cobblestonehouse](https://imgur.com/eVFxuXY.png)
+
+</details>
