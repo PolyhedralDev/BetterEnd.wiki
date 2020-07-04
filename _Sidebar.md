@@ -9,13 +9,16 @@
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
 * [Shattered End](https://github.com/dfsek/BetterEnd-Issues/wiki/Shattered-End)
 * [Void](https://github.com/dfsek/BetterEnd-Issues/wiki/Void)
+* [Starfield](https://github.com/dfsek/BetterEnd-Issues/wiki/Starfield)
+* [Aether Forest (PREMIUM ONLY)](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Forest)
+* [Aether Highlands Forest (PREMIUM ONLY)](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands-Forest)
 ## Structures
 * [Abandoned House](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
 * [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
 * [End House](https://github.com/dfsek/BetterEnd-Issues/wiki/End-House)
 * [End Stronghold](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Stronghold)
 * [Gold Dungeon](https://github.com/dfsek/BetterEnd-Issues/wiki/Gold-Dungeon)
-* [Shulker Nest](https://github.com/dfsek/BetterEnd-Issues/wiki/Shulker-Nest)
+* [End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ship)
 ## Configuration
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
 * [Example Configurations](https://github.com/dfsek-org/BetterEnd-Public/wiki/Example-Configurations)
