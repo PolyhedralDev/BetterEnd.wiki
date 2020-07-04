@@ -1,4 +1,4 @@
-Stone brick structures and small monuments that are scattered throughout the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether). They appear to be of what is left of an ancient civilization.
+Stone brick structures and monuments that are scattered throughout the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether). They appear to be of what is left of an ancient civilization.
 
 ## Images
 <details>
