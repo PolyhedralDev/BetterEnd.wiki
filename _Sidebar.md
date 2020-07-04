@@ -18,6 +18,7 @@
 * [Shulker Nest](https://github.com/dfsek/BetterEnd-Issues/wiki/Shulker-Nest)
 ## Configuration
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
+* [Example Configurations](https://github.com/dfsek-org/BetterEnd-Public/wiki/Example-Configurations)
 * [Custom Loot Tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables)
 * [Custom Structures](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Structures)
 * [MythicMob Spawning](https://github.com/dfsek/BetterEnd-Public/wiki/Random-MythicMob-Spawns)
