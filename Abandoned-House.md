@@ -15,8 +15,6 @@ The wooden abandoned houses loot chests tend to contain lots of wood, coal, and 
   ![wooden_house](https://imgur.com/gclQkEw.png)
   ![wooden_house](https://imgur.com/jQfeuSY.png)
   ![spruce_house](https://imgur.com/xapBJ2U.png)
-  ![spruce_house]()
-
 
 </details>
 
