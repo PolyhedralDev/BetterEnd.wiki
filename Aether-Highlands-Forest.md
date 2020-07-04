@@ -9,7 +9,7 @@ The Aether Highlands Forest consists of a forest of massive procedurally generat
 
 ## Structures
 The Aether Highlands Forest is home to the following **biome-specific** structures:
-* [Abandoned Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
+* [Spruce Abandoned Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
 * [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
 * [Gold Dungeons](https://github.com/dfsek/BetterEnd-Issues/wiki/Gold-Dungeon)
 
