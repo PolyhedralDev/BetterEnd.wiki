@@ -1,5 +1,5 @@
 ### End Tower
-Taller variant of the end house. They contain of a loot chest and great height advantage upon the isles of the end. Watch out as some are booby-trapped!
+Taller variant of the end house. They contain of a loot chest and have a great height advantage upon the isles of the end. Watch out as some are booby-trapped!
 
 ### Loot
 End tower loot chests tend to contain iron, gold, and diamonds. There is also a chance of their gear counterparts.
