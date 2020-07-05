@@ -1,4 +1,4 @@
-Houses of ender origin found upon the isles of the End. They contain of a loot chest in which may be booby-trapped.
+Houses of ender origin found upon the isles of the End. They contain of a loot chest full of valuable loot. Watch out as some may be booby-trapped!
 
 ### End House
 Regular end house that is made of purpur and endstone bricks with some quartz accenting.
