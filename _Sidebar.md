@@ -13,7 +13,7 @@
 * [Starfield](https://github.com/dfsek/BetterEnd-Issues/wiki/Starfield)
 * [Aether Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Forest)
 * [Aether Highlands Forest](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands-Forest)
-## Structures
+## [Structures](https://github.com/dfsek-org/BetterEnd-Public/wiki/Structures)
 * [Abandoned House](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
 * [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
 * [End House](https://github.com/dfsek/BetterEnd-Issues/wiki/End-House)
