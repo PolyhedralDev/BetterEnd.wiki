@@ -23,7 +23,7 @@
 * [Wrecked End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/Wrecked-End-Ship)
 * [End Tower](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Tower)
 
-## Configuration
+## [Configuration](https://github.com/dfsek-org/BetterEnd-Public/wiki/Configuration)
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
 * [Example Configurations](https://github.com/dfsek-org/BetterEnd-Public/wiki/Example-Configurations)
 * [Custom Loot Tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables)
