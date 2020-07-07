@@ -1,8 +1,7 @@
 Stone brick structures and monuments that are scattered throughout the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether). They appear to be of what is left of an ancient civilization.
 
 ## Variations
-There are several different remnants of Aether ruins from small to unique architecture.
-
+There are several different kinds of Aether ruins as they range from smaller to bigger types of what remained of an ancient civilization.
 ## Images
 <details>
   <summary>Images</summary>
