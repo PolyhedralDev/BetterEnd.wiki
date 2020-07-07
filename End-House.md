@@ -3,6 +3,9 @@ Houses of ender origin found upon the isles of the End. They contain of a loot c
 ### End House
 Regular end house that is made of purpur and endstone bricks with some quartz accenting.
 
+## Variations
+End houses can possibly be booby-trapped.
+
 ### Loot
 End house loot chests tend to contain lots of redstone materials along with iron, gold, and diamonds. There is also a chance of their gear counterparts.
 
