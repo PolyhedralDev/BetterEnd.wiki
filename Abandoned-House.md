@@ -1,4 +1,4 @@
-Houses made by explorers long ago that can be found in the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) that have been abandoned. There are several levels of decay that can be seen among different houses as some have crumbled into pieces. These houses tend to contain basic utility blocks such as furnaces and crafting tables. Abandoned houses in the [Aether Highlands](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands) also tend to have cobwebs scattered about them.
+Houses made by explorers long ago that can be found in the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) that have been abandoned. These houses tend to contain basic utility blocks such as furnaces and crafting tables. Abandoned houses in the [Aether Highlands](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands) also tend to have cobwebs scattered about them.
 
 ## Variations
 Abandoned houses have a range of several levels of decay that can occur to them from standing anciently to being reduced to rubble.
