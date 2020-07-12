@@ -15,7 +15,7 @@ You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEn
 End Cities must be enabled in [the config](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml). They are disabled by default, and it is not recommended to enable them. End Cities have no spawn checking, meaning they will frequently generate in the void. Additionally, they are rendered obsolete, since all the resources they hold are accounted for by BetterEnd. (Elytra in [Gold Dungeons](https://github.com/dfsek/BetterEnd-Public/wiki/Gold-Dungeon) and Shulkers at [Shulker Nests](https://github.com/dfsek/BetterEnd-Public/wiki/Shulker-Nest))
 ***
 
-### Can you support <version>?
+### Can you support &lt;version&gt;?
 
 No. The plugin was originally written for version 1.15, and is now being developed for 1.16, with 1.15 compatibility remaining. It is extremely unlikely that any version below 1.15 will ever be supported, as it makes no sense to use 1.14 or 1.13, as they're both unstable versions, and 1.12 and below would require a complete rewrite of the plugin, due to the extensive API changes from 1.12 to 1.13.  
 If you are using a version under 1.15, *why*? If your argument is that "it performs better", well, you're right, but you can get basically the same performance on modern versions by following the advice given [here](https://www.spigotmc.org/threads/guide-server-optimization%E2%9A%A1.283181/). Basically, BetterEnd was written to be run using modern software. It will not be ported to legacy software (1.12.2 is 3+ years old), since that would be a waste of development time.
