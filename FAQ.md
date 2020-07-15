@@ -7,7 +7,8 @@ If you downloaded Spigot from GetBukkit or any similar service, [not only is wha
 
 ### Why does my server lag when exploring?
 
-You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).
+You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).  
+Also use [Paper](https://papermc.io/).
 ***
 
 ### Where are the End Cities?
