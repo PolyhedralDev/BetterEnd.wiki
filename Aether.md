@@ -3,7 +3,7 @@ A forgotten land, where a bit of the Overworld found it's way into the End. The 
 ## Generation
 The Aether generates with the same island structure as the rest of the End, but has the same block pallet as the Overworld. It is based on the original [Aether Mod](https://www.curseforge.com/minecraft/mc-mods/the-aether).
 
-Clouds generate high above the Aether which is made of white stained glass.
+Clouds made of white stained glass also generate high above the Aether.
 
 ## Structures
 The Aether is home to the following **biome-specific** structures:
