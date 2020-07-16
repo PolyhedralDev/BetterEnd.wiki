@@ -28,4 +28,4 @@ There are a total of 13 advancements. These advancements are accomplished by mee
 * Access the advancements folder at `world/datapacks/bukkit/betterend`
 * The json files listed are the default advancements that come with BetterEnd
 * You can simply change the title, description, and item logo.
-* For more info and customization, check out the [Advancement Format](https://minecraft.gamepedia.com/Advancement/JSON_format) and [Advanced Advancement Guide](https://github.com/skylinerw/guides/blob/master/java/advancements.md)
+* For even more customization and info, check out the [Advancement Format](https://minecraft.gamepedia.com/Advancement/JSON_format) and [Advanced Advancement Guide](https://github.com/skylinerw/guides/blob/master/java/advancements.md)
