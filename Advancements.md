@@ -4,7 +4,10 @@
 
 There are a total of 13 advancements. These advancements are accomplished by meeting their requirements within BetterEnd.
 
-### BetterEnd Advancements 
+<details> 
+
+<summary>BetterEnd Advancements </summary>
+
 * Finally, Something Familiar - Enter the End
 * What Happened Here? - Enter the Shattered End
 * Funky Trees - Enter the Shattered Forest
@@ -18,6 +21,8 @@ There are a total of 13 advancements. These advancements are accomplished by mee
 * Embrace the Void - Travel below Y level -64
 * Ive Got a Bad Feeling About This... - Open a Gold Dungeon Chest. What could go wrong?
 * Dizzying Heights - Travel above Y level 5000
+
+</details>
 
 ### How to Customize
 * Access the advancements folder at `world/datapacks/bukkit/betterend`
