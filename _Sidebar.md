@@ -3,7 +3,7 @@
 * [Premium](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)
 * [FAQ/Common Issues](https://github.com/dfsek/BetterEnd-Public/wiki/FAQ)
 * [Pregeneration](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)
-## Biomes
+## [Biomes](https://github.com/dfsek-org/BetterEnd-Public/wiki/Biomes)
 * [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
 * [Aether Highlands](https://github.com/dfsek/BetterEnd-Public/wiki/Aether-Highlands)
 * [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End)
