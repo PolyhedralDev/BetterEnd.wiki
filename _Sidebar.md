@@ -31,3 +31,6 @@
 * [Custom Structures](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Structures)
 * [MythicMob Spawning](https://github.com/dfsek/BetterEnd-Public/wiki/Random-MythicMob-Spawns)
 * [Custom Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage)
+
+## Miscellaneous
+* [Advancements](https://github.com/dfsek/BetterEnd-Issues/wiki/Advancements)
