@@ -9,8 +9,7 @@ worlds:
 ``` 
 4. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
 5. Restart (re*start*, not re*load*) your server and you're good to go!
-
-### **NOTE: A custom generator such as this *will* be laggy, therefore it is *highly* recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration)**
+6. It is **highly** recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration) to _**ensure everything runs smoothly**_
 ---
 # Multiverse (World Management Plugin)
 1. Make sure you're running the latest version of Paper/Spigot ([Paper](https://papermc.io/) is strongly recommended, as it's a drop-in replacement for Spigot that drastically increases performance. Think of it like OptiFine for your server.)
@@ -25,3 +24,4 @@ worlds:
 ``` 
 5. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
 6. Restart (re*start*, not re*load*) your server and you're good to go!
+7. It is **highly** recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration) to _**ensure everything runs smoothly**_
