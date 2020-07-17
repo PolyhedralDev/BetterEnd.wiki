@@ -7,7 +7,7 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 * Advancements! Premium adds 13 custom End-themed advancements!
 * Premium gives you the ability to implement [custom loot tables](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Loot-Tables) in structures!
 * Premium allows you to implement [custom structures](https://github.com/dfsek/BetterEnd-Public/wiki/Custom-Structures)!
-* Premium allows you to implement a [configurable time](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) in which Gold Dungeon bosses respawn
+* Premium allows you to implement a [configurable time](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) in which Gold Dungeon bosses respawn!
 * It supports the plugin's development!
 
 ## How do I get Premium?
