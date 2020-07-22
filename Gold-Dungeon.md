@@ -8,3 +8,14 @@ Currently, the single loot chest contains many valuable items such as iron and g
 
 ## Boss Fight
 The Gold Dungeon can be configured to house a [MythicMobs Boss Fight](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage).
+
+## Images
+<details>
+  <summary>Images</summary>
+
+  ![golddungeon](https://imgur.com/tWrdpsw.png)
+  ![golddungeon](https://imgur.com/XujMh8j.png)
+  ![golddungeon](https://imgur.com/rIER4Y7.png)
+
+
+</details>
