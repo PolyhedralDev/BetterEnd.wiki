@@ -1,4 +1,4 @@
-TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make a one-time donation on PayPal](http://paypal.me/dfsek).
+TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [Buy it on Spigot.](https://www.spigotmc.org/resources/81158/).
 
 # Details
 ## Why Premium?
@@ -15,15 +15,17 @@ TL;DR To get premium, [become a Patron](https://www.patreon.com/dfsek), or [make
 
 ### Patreon
 * [Becoming a Patron](https://www.patreon.com/dfsek) that donates $5 or more per month will give you access to **all** premium builds, so long as you remain a Patron.
-* Using Patreon is recommended, as it allows you to instantly gain access to the plugin rather than having to wait to manually be verified, and supports development long-term.
+* Becoming a patron also grants you access to pre-releases and betas!
 
-### PayPal
-* [Making a PayPal donation](http://paypal.me/dfsek) of $10 or more will grant you access to **all** premium builds, current and future.
-* If you have donated, send a receipt of the PayPal transaction to dfsek on Discord.
-* You will receive a Discord role granting you access to a channel containing premium builds.
+### Spigot
+* Purchase the plugin from the [Premium page on Spigot](https://www.spigotmc.org/resources/81158/)
 
-## Premium Rules
-* You may use the premium version of this resource on as many of **your** servers as you would like, without having to pay for each.
-* Do not redistribute the premium version in any way. Do not give it to other people, upload it to the Internet, etc.
+### Terms
+By purchasing BetterEnd, you agree to the following terms:
+* You may not redistribute/resell this resource, in part or in whole.
+* You may use this resource on as many of your servers as you wish, without having to purchase for each.
+* No refunds will be given - Make sure this is the resource for you before purchasing. We will be glad to answer any questions you may have on our Discord server!
+* These terms may be updated without notice, and you will be expected to abide by the new terms.
+
 
 **If you are found to be in violation of these rules, your access to the premium resource may be revoked, and if applicable, a DMCA takedown may be filed.**
