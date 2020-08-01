@@ -1,6 +1,6 @@
 **As of BetterEnd v1.3.0, a feature called MythicBosses is implemented. This feature allows users to create custom boss fights in the Gold Dungeon structure via MythicMobs. This page will demonstrate the basics of its capabilities.**
 
-**As of BetterEnd Premium v3.6.0, a configurable time (in days) for Gold Dungeon bosses to respawn implemented.**
+**As of BetterEnd Premium v3.6.0, a configurable time (in days) for Gold Dungeon bosses to respawn was implemented.**
 
 ---
 
