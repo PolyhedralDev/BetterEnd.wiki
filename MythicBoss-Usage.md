@@ -1,6 +1,6 @@
 **As of BetterEnd v1.3.0, a feature called MythicBosses is implemented. This feature allows users to create custom boss fights in the Gold Dungeon structure via MythicMobs. This page will demonstrate the basics of its capabilities.**
 
-**As of BetterEnd Premium v3.6.0, a configurable time for Gold Dungeons to let a boss spawn again was implemented.**
+**As of BetterEnd Premium v3.6.0, a configurable time (in days) for Gold Dungeon bosses to respawn implemented.**
 
 ---
 
@@ -34,4 +34,4 @@ SkeletonKingItemDrops:
 Now you have an exciting boss fight for your players to complete before being rewarded with an Elytra!
 If you would like to customize your boss, see the [MythicMobs documentation](https://www.mythicmobs.net/manual/doku.php) for designing your own. When you are done, simply change `aether.mythic-boss.gold-name` in BetterEnd's `config.yml` to the name of your boss.
 
-**PREMIUM ONLY: You can set a respawn time for [Gold Dungeon](https://github.com/dfsek-org/BetterEnd-Public/wiki/Gold-Dungeon) bosses by changing the `respawn-time` in BetterEnd's `config.yml`**
+**PREMIUM ONLY: You can set a respawn time (in days) for [Gold Dungeon](https://github.com/dfsek-org/BetterEnd-Public/wiki/Gold-Dungeon) bosses by changing the `respawn-time` in BetterEnd's `config.yml`**
