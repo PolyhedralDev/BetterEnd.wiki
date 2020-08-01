@@ -23,7 +23,7 @@
 * [End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ship)
 * [Wrecked End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/Wrecked-End-Ship)
 * [End Tower](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Tower)
-
+* [End Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ruins)
 ## [Configuration](https://github.com/dfsek-org/BetterEnd-Public/wiki/Configuration)
 * [config.yml](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml)
 * [Example Configurations](https://github.com/dfsek-org/BetterEnd-Public/wiki/Example-Configurations)
