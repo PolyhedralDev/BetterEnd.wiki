@@ -8,3 +8,4 @@
 * [End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ship)
 * [Wrecked End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/Wrecked-End-Ship)
 * [End Tower](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Tower)
+* [End Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ruins)
