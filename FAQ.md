@@ -2,12 +2,12 @@
 
 End Cities must be enabled in [the config](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml). They are disabled by default, and it is not recommended to enable them. End Cities have no spawn checking, meaning they will frequently generate in the void. Additionally, they are rendered obsolete, since all the resources they hold are accounted for by BetterEnd. (Elytra in [Gold Dungeons](https://github.com/dfsek/BetterEnd-Public/wiki/Gold-Dungeon) and Shulkers at [Shulker Nests](https://github.com/dfsek/BetterEnd-Public/wiki/Shulker-Nest))
 ***
-### Why does my server lag when exploring?
+### My server lags when exploring!
 
 You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).  
 It is also recommended to use [Paper](https://papermc.io/) to increase overall performance and enable async world generation.
 ***
-### Where are the Main Island's obsidian pillars?
+### The main island's obsidian pillars are missing!
 
 You are running an outdated version of Paper or Spigot. 
 
