@@ -10,11 +10,11 @@
 
 | Structure Name  | Structure ID                                                                                  |
 |-----------------|-----------------------------------------------------------------------------------------------|
-| Abandoned House | `wood_house`, `spruce_house`, `cobble_house`                                                                  |
+| Abandoned House | `wood_house`, `spruce_house`, `cobble_house`                                                  |
 | End House       | `end_house`                                                                                   |
 | End Stronghold  | `stronghold`                                                                                  |
 | Shulker Nest    | `shulker_nest`                                                                                |
-| Gold Dungeon    | `gold_dungeon` (When [MythicBoss](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) is disabled)<br>`gold_dungeon_boss` (When [MythicBoss](https://github.com/dfsek/BetterEnd-Public/wiki/MythicBoss-Usage) is enabled) |
+| Gold Dungeon    | `gold_dungeon`                                                                                |
 | End Ship        | `end_ship`                                                                                    |
 | End Tower       | `end_tower`                                                                                   |
 
