@@ -204,7 +204,6 @@ ores:
   # ORE_MATERIAL: [WEIGHT, VEIN_SIZE]
   # Similar to structure definitions. Ores can be defined for all biomes, not just Aether ones!
   # Note that vein sizes over 100 result in theoretically infinitely large veins, therefore it is recommended to keep vein size under 95.
-  # If one has a weight of 1, and the other's weight is 2, then there is a 33.3% chance of the first generating, and a 66.7% chance for the second.
   biomes:
     AETHER:
       COAL_ORE: [40, 85]
