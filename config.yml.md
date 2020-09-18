@@ -1,151 +1,254 @@
+## BetterEnd Master Config File
+
+<details>
+    <summary>config.yml</summary>
+
 ```yaml
-#BetterEnd Generator Configuration
 
-#Update Checker settings
+# BetterEnd Master config file
+# WORLD OPTIONS ARE FOUND IN WORLD CONFIGS!
+
+# Do not change this value!
+config-version: 1
+
+# Update Checker settings
 update-checker:
-  #Enable/Disable the Update Checker
+  # Enable/disable the update checker.
   enable: true
-  #Frequency at which updates are checked for (in seconds)
-  frequency: 3600
+  # The frequency (in seconds) to check for updates (21600 = 6 hours)
+  frequency: 21600
 
-#Language in which to display plugin messages. 
-#Available languages are en_us (English), vi (Vietnamese), es (Spanish), afr_sa (Afrikaans), zh_cn (Simplified Chinese), and da (Danish)
+# The language in which to display plugin messages
 lang: en_us
 
-#When enabled, the entire world will be an Aether biome. 
-#Keep in mind that this prevents the Main Island from generating.
-all-aether: false
+# Enables/disables generation of custom trees in all worlds
+big-trees-everywhere: false;
 
-#Whether or not to use Overworld biomes (Useful for making an Aether dimension)
-overworld: false
+# How much longer should it take to grow a big tree?
+tree-sapling-growth-modifier: 8
 
-#Weights of structures, used in random selections.
-#When a structure spawn candidate location is chosen, a structure is randomly selected from a list, 
-#based on its weight. The probability of any one structure being chosen is:
-# (Structure Weight) / (Total Weight)
-#The default weights are out of 100, but they can add up to any number. If they add to 100, the weight
-#is equal to the percent chance of that structure being chosen.
-structure-weight:
-  #Structures that generate in the End, Shattered End, and Void biomes (And their variants)
-  end:
-    end_tower: 19
-    stronghold: 19
-    end_house: 19
-    shulker_nest: 19
-    end_ship: 5
-    wrecked_end_ship: 19
-  #Structures that generate in the Aether biome (And its variants)
-  aether:
-    gold_dungeon: 2
-    cobble_house: 49
-    wood_house: 49
+# Whether to use parallel generation
+parallel: true
 
-#Configuration options for the Outer End Islands
-outer-islands:
-  #Whether or not to teleport players who fall off islands to the Overworld (Everywhere) (Premium only)
-  fall-to-overworld: false
-  #Structure options
-  structures:
-    #The percent chance that a structure will attempt to generate in a chunk.
-    chance-per-chunk: 6
-    #Options for the Shulker Nest structure
-    shulker-nest:
-      #Number of attempts made to spawn Shulkers after generation
-      shulker-spawn-attempts: 8
-  #Ruin options
-  ruins:
-    #The percent chance that a ruin will attempt to generate in a chunk.
-    chance-per-chunk: 30
-  #This value sets island size; larger values generate larger islands.
-  noise: 56
-  #The height of islands, on the top and bottom.
-  height-multiplier:
-    #Top height multiplier. Increasing this causes islands to become taller and more round on the top.
-    top: 6
-    #Botom height multiplier. Increasing this causes islands to have taller undersides.
-    bottom: 52
-  #The Y-value of the surface of the island.
-  island-height: 64
-  #The percent of area that will be land. Smaller values generate many disconnected, small islands, while larger
-  #values generate a large landmass with holes in it. Any value over 100 will generate all land.
-  island-threshold: 30
-  #Whether or not to enable End Cave decoration.
-  cave-decoration: true
-  #The average size of the biomes; bigger values correspond to larger biome sizes.
-  biome-size: 1024
-  #The distribution of different climates
-  climate-noise: 384
-  #The amount of spread of the heat noise (used to calculate Aether/Aether Highlands difference), larger values correspond to
-  #larger, but much farther apart, Aether Highlands biomes.
-  heat-noise: 512
-  #Whether or not to generate Vanilla End Cities. Enabling this is not recommended, as every resource found in End Cities has been
-  #accounted for, and Minecraft has no spawn checking for End Cities, meaning they will generate in the void very frequently.
-  generate-end-cities: false
+# Whether to generate Vanilla End Cities. It is not recommended to enable this.
+generate-end-cities: false
 
-#Configuration options for the Aether biome.
-aether:
-  #Whether or not to teleport players who fall off islands to the Overworld (Only in the Aether) (Premium only)
-  fall-to-overworld: true
-  #Configuration options for Aether Clouds.
-  clouds:
-    #Whether or not to enable Aether Clouds.
-    enable-clouds: true
-    #The average size of Aether Clouds; larger values correspond to larger clouds.
-    cloud-noise: 36
-    #The height of the first layer of clouds.
-    cloud-height: 128
-  #Configuration options for ore generation.
-  ores:
-    #Whether or not to enable ore generation.
-    enable-ores: true
-    #The number of tries made to generate ores in a chunk. Higher values generate more ores.
-    ore-chance: 20
-    #The weights of each ore generating. Higher values mean higher chances. Set values to zero to disable specific ores.
-    weights:
-      coal_ore: 40
-      iron_ore: 25
-      gold_ore: 10
-      redstone_ore: 10
-      lapis_ore: 10
-      diamond_ore: 3
-      emerald_ore: 2
-  #Whether or not to enable Aether Cave decoration.
-  cave-decoration: true
-  #Configuration options for Aether animals.
-  animals:
-    #The chance that an animal herd will attempt to spawn in a chunk.
-    herd-chance-per-chunk: 15
-    #The minimum size of the herd
-    herd-min-size: 2
-    #The maximum size of the herd
-    herd-max-size: 5
-  #Configuration options for MythicMobs Bosses.
-  mythic-boss:
-    #Whether or not to enable MythicMobs integration.
-    enable: false
-    #The name of the boss spawned in the Gold Dungeon.
-    gold-name: SkeletonKing
-    #The amount of time (in days) for the chest to cool down
-    respawn-time: 14
-
-#Configuration options for trees.
-trees:
-  #Minimum number of tree generation attempts per chunk.
-  min-per-chunk: 4
-  #Maximum number of tree generation attempts per chunk.
-  max-per-chunk: 7
-  #Configuration options for Obsidian Pillars found in the Shattered End.
-  obsidian-pillars:
-    #Maximum height of the pillars.
-    max-height: 14
-    #Minimum height of the pillars.
-    min-height: 7
-
-#Whether or not to prevent Endermen from picking up blocks.
-#Note that this only applies in the Aether and Aether Highlands biomes.
-#This is useful in preventing Endermen from picking apart the Aether.
-prevent-enderman-block-pickup: true
-
-#Whether or not to enable plugin debugging messages.
+# Enable/disable debug mode
 debug: false
 ```
+</details>
+
+## BetterEnd World Configuration File
+
+<details>
+    <summary>world_the_end.yml</summary>
+
+```yaml
+# BetterEnd world configuration file
+# Settings changed here only affect the world the file is named for.
+
+# Terrain options
+terrain:
+  noise:
+    octaves: 5
+    island-size: 96
+  height:
+    top: 6
+    bottom: 36
+  ground-level: 64
+  main-island: true
+  outer-end-radius: 1000
+  biomes:
+    size: 1024
+    climate-distribution: 512
+    # Options to enable/disable biomes.
+    # To disable a biome, replace it with another one.
+    replacements:
+      AETHER: AETHER
+      AETHER_HIGHLANDS: AETHER_HIGHLANDS
+      AETHER_FOREST: AETHER_FOREST
+      AETHER_HIGHLANDS_FOREST: AETHER_HIGHLANDS_FOREST
+      VOID: VOID
+      VOID_END_BORDER: VOID_END_BORDER
+      VOID_AETHER_BORDER: VOID_AETHER_BORDER
+      VOID_AETHER_HIGHLANDS_BORDER: VOID_AETHER_HIGHLANDS_BORDER
+      AETHER_HIGHLANDS_BORDER: AETHER_HIGHLANDS_BORDER
+      STARFIELD: STARFIELD
+      END: END
+      SHATTERED_END: SHATTERED_END
+      # The line below demonstrates how a biome replacement would be done. In that scenario, all Shattered End biomes would be replaced with End.
+      #SHATTERED_END: END
+      SHATTERED_FOREST: SHATTERED_FOREST
+
+disable-enderman-block-pickup-aether: true
+
+# Configuration for players falling to overworld (Premium only)
+fall:
+  fall-to-overworld:
+    # Enables/disables players falling to the Overworld from Aether biomes.
+    enable-aether: true
+    # Enables/disables players falling to the overworld everywhere.
+    enable-everywhere: false
+
+# Fractal tree configuration (Premium only)
+trees:
+  fractal-trees:
+    # Settings for growing Fractal Trees from saplings. If you wish to grow them in all worlds, a setting is available in the master config.
+    from-sapings:
+      # Grows trees from saplings in their respective biomes (Giant Spruce in Aether Highlands Forest, and Giant Oak in Aether Forest)
+      in-biomes: true
+      # Grows trees from saplings in the entire world.
+      in-world: false
+
+structures:
+  chance-per-chunk: 20
+  # Defines the distribution of structures in biomes.
+  distribution:
+    # Biome ID. Valid IDs are AETHER, AETHER_HIGHLANDS, AETHER_FOREST, AETHER_HIGHLANDS_FOREST, VOID_AETHER_BORDER, VOID_AETHER_HIGHLANDS_BORDER, AETHER_HIGHLANDS_BORDER, VOID, VOID_END_BORDER, STARFIELD, END, SHATTERED_END, and SHATTERED_FOREST.
+    AETHER:
+      # STRUCTURE_NAME: WEIGHT
+      # Included structure names are: AETHER_RUIN, COBBLE_HOUSE, END_HOUSE, END_RUIN, END_SHIP, END_TOWER, SHULKER_NEST, SPRUCE_WOOD_HOUSE, STRONGHOLD, VOID_STAR, GOLD_DUNGEON, WOOD_HOUSE, and WRECKED_END_SHIP
+      # If you have defined custom structures, the ID of any custom structure defined for this world may also be used.
+      # Weight is the relative probability of a structure generating. For example, if there are 2 structures defined for a biome, each with a weight of 1, then there is a 50% chance that each generates.
+      # If one has a weight of 1, and the other's weight is 2, then there is a 33.3% chance of the first generating, and a 66.7% chance for the second.
+      AETHER_RUIN: 75
+      WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+      # The line below would add the example custom structure (shown below) to the Aether, with a weight of 10.
+      #EXAMPLE: 10
+    AETHER_HIGHLANDS:
+      AETHER_RUIN: 75
+      SPRUCE_WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    AETHER_FOREST:
+      AETHER_RUIN: 75
+      WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    AETHER_HIGHLANDS_FOREST:
+      AETHER_RUIN: 75
+      SPRUCE_WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    VOID: {}
+    VOID_END_BORDER:
+      END_RUIN: 60
+      END_HOUSE: 10
+      END_TOWER: 6
+      END_SHIP: 1
+      SHULKER_NEST: 10
+      STRONGHOLD: 12
+    VOID_AETHER_BORDER:
+      AETHER_RUIN: 75
+      WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    VOID_AETHER_HIGHLANDS_BORDER:
+      AETHER_RUIN: 75
+      SPRUCE_WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    AETHER_HIGHLANDS_BORDER:
+      AETHER_RUIN: 75
+      SPRUCE_WOOD_HOUSE: 12
+      COBBLE_HOUSE: 12
+      GOLD_DUNGEON: 1
+    STARFIELD:
+      VOID_STAR: 1
+    END:
+      END_RUIN: 60
+      END_HOUSE: 10
+      END_TOWER: 6
+      END_SHIP: 1
+      SHULKER_NEST: 10
+      STRONGHOLD: 12
+      WRECKED_END_SHIP: 1
+    SHATTERED_END:
+      END_RUIN: 85
+      END_SHIP: 1
+      STRONGHOLD: 14
+    SHATTERED_FOREST:
+      END_RUIN: 85
+      END_SHIP: 1
+      STRONGHOLD: 14
+  # Custom structure definitions.
+  # Structures defined here may be used in the above biome configuration section, by adding the ID to the biome list. See the commented line in the Aether's structure definitions.
+  # Example definition demonstrating all available features:
+  #
+  #custom:
+  #  EXAMPLE:
+  #    name: "example.nbt"
+  #    spawn:
+  #      type: GROUND
+  #      offset: 1
+  #    features:
+  #      block_replace:
+  #        material: COBWEB
+  #        percent: 50.0
+  #      spawn_mob:
+  #        type: SHEEP
+  #        min: 1
+  #        max: 3
+  #      loot:
+  #        name: "exampleLoot.json"
+  custom: {}
+
+ores:
+  # Whether to generate ores in the world.
+  generate-ores: true
+  # The number of attempts to make in each chunk.
+  attempts: 120
+  # Ore settings in biomes
+  # ORE_MATERIAL: [WEIGHT, VEIN_SIZE]
+  # Similar to structure definitions. Ores can be defined for all biomes, not just Aether ones!
+  # Note that vein sizes over 100 result in theoretically infinitely large veins, therefore it is recommended to keep vein size under 95.
+  # If one has a weight of 1, and the other's weight is 2, then there is a 33.3% chance of the first generating, and a 66.7% chance for the second.
+  biomes:
+    AETHER:
+      COAL_ORE: [40, 85]
+      IRON_ORE: [25, 50]
+      GOLD_ORE: [10, 50]
+      REDSTONE_ORE: [10, 65]
+      LAPIS_ORE: [10, 75]
+      DIAMOND_ORE: [3, 50]
+      EMERALD_ORE: [2, 40]
+    AETHER_HIGHLANDS:
+      COAL_ORE: [40, 85]
+      IRON_ORE: [25, 50]
+      GOLD_ORE: [10, 50]
+      REDSTONE_ORE: [10, 65]
+      LAPIS_ORE: [10, 75]
+      DIAMOND_ORE: [3, 50]
+      EMERALD_ORE: [2, 40]
+    AETHER_FOREST:
+      COAL_ORE: [40, 85]
+      IRON_ORE: [25, 50]
+      GOLD_ORE: [10, 50]
+      REDSTONE_ORE: [10, 65]
+      LAPIS_ORE: [10, 75]
+      DIAMOND_ORE: [3, 50]
+      EMERALD_ORE: [2, 40]
+    AETHER_HIGHLANDS_FOREST:
+      COAL_ORE: [40, 85]
+      IRON_ORE: [25, 50]
+      GOLD_ORE: [10, 50]
+      REDSTONE_ORE: [10, 65]
+      LAPIS_ORE: [10, 75]
+      DIAMOND_ORE: [3, 50]
+      EMERALD_ORE: [2, 40]
+
+caves:
+  # Whether to enable the new cave system.
+  enable: false
+
+boss:
+  # Enable/disable the MythicMobs boss fight
+  enable: true
+  # Amount of time before boss respawns (premium only). https://en.wikipedia.org/wiki/ISO_8601#Durations
+  respawn-time: PT0S
+  # The name of the boss to spawn
+  gold-name: SkeletonKing
+```
+</details>
