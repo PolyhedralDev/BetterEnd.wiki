@@ -112,7 +112,7 @@ structures:
       # Weight is the relative probability of a structure generating. For example, if there are 2 structures defined for a biome, each with a weight of 1, then there is a 50% chance that each generates.
       # If one has a weight of 1, and the other's weight is 2, then there is a 33.3% chance of the first generating, and a 66.7% chance for the second.
       # Looking at the weights below. The total of the weights all together is 100 (72 + 12 + 12 + 1) for the structures in the Aether.
-      # Each individual weight out of the total weight equals the chance of it generating. Such as 75/100 = 75%, 12/100 = 12%, and 1/100 = 1%.
+      # Each individual weight out of the total weight equals the chance of generation. Such as 75/100 = 75%, 12/100 = 12%, and 1/100 = 1%.
       AETHER_RUIN: 75
       WOOD_HOUSE: 12
       COBBLE_HOUSE: 12
@@ -207,6 +207,8 @@ ores:
   # Similar to structure definitions. Ores can be defined for all biomes, not just Aether ones!
   # Note that vein sizes over 100 result in theoretically infinitely large veins, therefore it is recommended to keep vein size under 95.
   # If one has a weight of 1, and the other's weight is 2, then there is a 33.3% chance of the first generating, and a 66.7% chance for the second.
+  # Looking at the weights below. The total of the weights all together is 100 (40 + 25 + 10 + 10 + 10 + 3 + 2) for ore generation in the Aether.
+  # Each individual weight out of the total weight equals the chance of generation. Such as 40/100 = 40%, 10/100 = 10%, and 3/100 = 3%.
   biomes:
     AETHER:
       COAL_ORE: [40, 85]
