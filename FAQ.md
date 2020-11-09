@@ -1,10 +1,10 @@
 ### Where are the End Cities?
 
-End Cities must be enabled in [the config](https://github.com/dfsek/BetterEnd-Issues/wiki/config.yml). They are disabled by default, and it is not recommended to enable them. End Cities have no spawn checking, meaning they will frequently generate in the void. Additionally, they are rendered obsolete, since all the resources they hold are accounted for by BetterEnd. (Elytra in [Gold Dungeons](https://github.com/dfsek/BetterEnd-Public/wiki/Gold-Dungeon) and Shulkers at [Shulker Nests](https://github.com/dfsek/BetterEnd-Public/wiki/Shulker-Nest))
+End Cities must be enabled in [the config](./config.yml). They are disabled by default, and it is not recommended to enable them. End Cities have no spawn checking, meaning they will frequently generate in the void. Additionally, they are rendered obsolete, since all the resources they hold are accounted for by BetterEnd. (Elytra in [Gold Dungeons](./Gold-Dungeon) and Shulkers at [Shulker Nests](./Shulker-Nest))
 ***
 ### My server lags when exploring!
 
-You probably haven't [pregenerated your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration).  
+You probably haven't [pregenerated your world](./Pregeneration).  
 It is also recommended to use [Paper](https://papermc.io/) to increase overall performance and enable async world generation.
 ***
 ### The main island's obsidian pillars are missing!

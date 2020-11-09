@@ -1,4 +1,4 @@
-Pieces of purpur and endstone brick structures that are scattered throughout the [End](https://github.com/dfsek/BetterEnd-Issues/wiki/End).
+Pieces of purpur and endstone brick structures that are scattered throughout the [End](./End).
 
 ## Variations
 There are several different kinds of End ruins as they range from many different sizes and aspects.

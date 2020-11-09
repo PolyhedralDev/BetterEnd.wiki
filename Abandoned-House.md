@@ -1,11 +1,11 @@
-Houses made by explorers long ago that can be found in the [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether) that have been abandoned. These houses tend to contain basic utility blocks such as furnaces and crafting tables. Abandoned houses in the [Aether Highlands](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands) also tend to have cobwebs scattered about them.
+Houses made by explorers long ago that can be found in the [Aether](./Aether) that have been abandoned. These houses tend to contain basic utility blocks such as furnaces and crafting tables. Abandoned houses in the [Aether Highlands](./Aether-Highlands) also tend to have cobwebs scattered about them.
 
 ## Variations
 Abandoned houses have a range of several levels of decay that can occur to them from standing anciently to being reduced to rubble.
 
 ### Wooden Abandoned Houses
-- **Oak abandoned houses** can be found in the regular [Aether](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether)
-- **Spruce abandoned houses** can be found in the [Aether Highlands](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Highlands)
+- **Oak abandoned houses** can be found in the regular [Aether](./Aether)
+- **Spruce abandoned houses** can be found in the [Aether Highlands](./Aether-Highlands)
 
 ### Loot
 The wooden abandoned houses loot chests tend to contain lots of wood, coal, and torches. There is also a chance for iron gear such as iron armor and tools.

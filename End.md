@@ -5,12 +5,12 @@ This biome generates almost identically to the Vanilla End biome, with floating 
 
 ## Structures
 The End is home to the following structures:
-* [End Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/End-House)
-* [End Strongholds](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Stronghold)
-* [Shulker Nests](https://github.com/dfsek/BetterEnd-Issues/wiki/Shulker-Nest)
-* [End Tower](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Tower)
-* [End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/End-Ship)
-* [Wrecked End Ship](https://github.com/dfsek/BetterEnd-Issues/wiki/Wrecked-End-Ship)
+* [End Houses](./End-House)
+* [End Strongholds](./End-Stronghold)
+* [Shulker Nests](./Shulker-Nest)
+* [End Tower](./End-Tower)
+* [End Ship](./End-Ship)
+* [Wrecked End Ship](./Wrecked-End-Ship)
 
 ## Images
 <details>

@@ -1,4 +1,4 @@
-# NOTE: THIS IS A [PREMIUM](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)-ONLY FEATURE!
+# NOTE: THIS IS A [PREMIUM](./Premium)-ONLY FEATURE!
 
 ## As of Premium version 3.3.0, Mythic Mobs can be configured to randomly spawn throughout the End.
 * To set up this feature, create a file called `mythicSpawns.yml` in the `/plugins/BetterEnd/` directory.

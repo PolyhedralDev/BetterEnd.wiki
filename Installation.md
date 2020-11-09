@@ -10,7 +10,7 @@ worlds:
 ``` 
 5. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
 6. Restart (re*start*, not re*load*) your server and you're good to go!
-7. It is **highly** recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration) to _**ensure everything runs smoothly**_
+7. It is **highly** recommended to [pregenerate your world](./Pregeneration) to _**ensure everything runs smoothly**_
 ---
 # Multiverse (World Management Plugin)
 1. Install [Gaea](https://www.spigotmc.org/resources/84655/).
@@ -26,4 +26,4 @@ worlds:
 ``` 
 6. If you have previously started your server, delete the `world_the_end` folder, to re-generate the end using the plugin's custom generator.
 7. Restart (re*start*, not re*load*) your server and you're good to go!
-8. It is **highly** recommended to [pregenerate your world](https://github.com/dfsek/BetterEnd-Public/wiki/Pregeneration) to _**ensure everything runs smoothly**_
+8. It is **highly** recommended to [pregenerate your world](./Pregeneration) to _**ensure everything runs smoothly**_

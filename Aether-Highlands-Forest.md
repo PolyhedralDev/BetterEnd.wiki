@@ -1,4 +1,4 @@
-# NOTE: THIS IS A [PREMIUM](https://github.com/dfsek/BetterEnd-Public/wiki/Premium)-ONLY FEATURE!
+# NOTE: THIS IS A [PREMIUM](./Premium)-ONLY FEATURE!
 
 ## As of Premium version 3.1.0, the Aether Highlands Forest generates in the Aether.
 
@@ -9,9 +9,9 @@ The Aether Highlands Forest consists of a forest of massive procedurally generat
 
 ## Structures
 The Aether Highlands Forest is home to the following **biome-specific** structures:
-* [Abandoned Houses](https://github.com/dfsek/BetterEnd-Issues/wiki/Abandoned-House)
-* [Aether Ruins](https://github.com/dfsek/BetterEnd-Issues/wiki/Aether-Ruins)
-* [Gold Dungeons](https://github.com/dfsek/BetterEnd-Issues/wiki/Gold-Dungeon)
+* [Abandoned Houses](./Abandoned-House)
+* [Aether Ruins](./Aether-Ruins)
+* [Gold Dungeons](./Gold-Dungeon)
 
 ## Images
 <details>
