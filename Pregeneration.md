@@ -4,4 +4,4 @@ Pregeneration generates all the chunks in your world out to a certain distance, 
 
 Pregeneration can be done using plugins such as [Chunky](https://www.spigotmc.org/resources/81534/). Documentation can be found on their respective pages.
 
-Other pregeneration plugins exist, but Chunkmaster is recommended, as it is designed around Paper's optimized chunk generation.
+Other pregeneration plugins exist, but Chunky is recommended, as it is designed around Paper's optimized chunk generation.
